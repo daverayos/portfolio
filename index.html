@@ -147,10 +147,6 @@ body[data-side=creative] .menu .r-ve,body[data-side=tech] .menu .r-ui{order:-1}
 .cols ul:not(.chips){margin-left:18px}.cols li{margin-bottom:4px}
 .note{background:var(--bg2);border-left:5px solid var(--lime);padding:14px 18px;border-radius:12px;font-size:.96rem;margin-top:8px}
 .note strong{color:var(--head)}
-.yt{display:grid;grid-template-columns:1.15fr 1fr;gap:36px;align-items:center}
-.yt .bigk{font:800 clamp(3.6rem,7vw,5.4rem) var(--d);color:var(--acc);line-height:.9}
-.yt .bigk small{display:block;font:700 1rem var(--b);color:var(--text);margin-top:8px}
-.yt p{margin:14px 0 18px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 16px}
 .tab{border:2px solid var(--line);background:var(--card);padding:8px 18px;border-radius:999px;font:700 .92rem var(--b);cursor:pointer;color:var(--head);transition:.3s var(--ease)}
 .tab:hover{border-color:var(--lime)}
@@ -216,7 +212,9 @@ body[data-side=creative] .menu .r-ve,body[data-side=tech] .menu .r-ui{order:-1}
 .vc .top{display:flex;justify-content:space-between;align-items:center}
 .vc em{font:800 3.2rem var(--d);font-style:normal;color:var(--lime);line-height:1}
 .vc h3{font-size:1.7rem;color:#fff;margin-top:auto}
-.vc .bot{display:flex;align-items:center;gap:10px;color:var(--lime);font-weight:700;font-size:.95rem}
+.vc .bot{display:flex;align-items:center;gap:10px;color:var(--lime);font-weight:700;font-size:.95rem;margin-top:auto}
+.vc{gap:12px;min-height:300px}.vc h3{margin-top:0;font-size:1.45rem}
+.vc .who{font-weight:700;font-size:.85rem;color:var(--mute)}.vc .vd{color:var(--mute);font-size:.95rem;line-height:1.55}
 .bring{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:14px 0 30px}
 .bring div{background:var(--panel);color:#fff;border-top:4px solid var(--lime);border-radius:20px;padding:24px;font:800 1.45rem var(--d);line-height:1.1;transition:transform .4s var(--ease)}
 .bring div:hover{transform:translateY(-6px)}
@@ -567,18 +565,24 @@ footer{background:var(--ink);color:var(--mute);text-align:center;padding:22px;fo
     <p class="lab rv" data-type>Videos</p>
     <h2 class="rv">Watch my edits.</h2>
     <div class="vids">
-      <a class="vc rv" href="https://vt.tiktok.com/ZSpWLxsVa/" target="_blank" rel="noopener"><div class="top"><em>01</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><h3>Most Viewed Video</h3><div class="bot">1.3M views &middot; Watch on TikTok<b class="arr" aria-hidden="true">&rarr;</b></div></a>
-      <a class="vc rv" style="--dl:.1s" href="https://youtube.com/shorts/WD6L3MvOHGU" target="_blank" rel="noopener"><div class="top"><em>02</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><h3>Great Video Flow</h3><div class="bot">Watch on YouTube Shorts<b class="arr" aria-hidden="true">&rarr;</b></div></a>
-      <a class="vc rv" style="--dl:.2s" href="https://www.facebook.com/share/v/1DuJGwAMJS/" target="_blank" rel="noopener"><div class="top"><em>03</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><h3>Where It All Sparked</h3><div class="bot">Watch on Facebook<b class="arr" aria-hidden="true">&rarr;</b></div></a>
+      <a class="vc rv" href="https://www.tiktok.com/@bossarchzeroone/video/7614379739658177810" target="_blank" rel="noopener"><div class="top"><em>01</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><span class="who">BOSS.ARCH · TikTok</span><h3>Most Viewed Video</h3><p class="vd">BOSS.ARCH's most viewed video.</p><div class="bot">1.3M views · Watch on TikTok<b class="arr" aria-hidden="true">&rarr;</b></div></a>
+      <a class="vc rv" style="--dl:0.1s" href="https://youtu.be/7ffF_lDKY9U" target="_blank" rel="noopener"><div class="top"><em>02</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><span class="who">Insanity21 · YouTube</span><h3>Most Viewed Long-Form Video</h3><p class="vd">Insanely CHEAP Moss &amp; Bonemeal Farm, my most viewed long-form video.</p><div class="bot">140K views · Watch on YouTube<b class="arr" aria-hidden="true">&rarr;</b></div></a>
+      <a class="vc rv" style="--dl:0.2s" href="https://www.tiktok.com/@bossarchzeroone/video/7613728906398534920" target="_blank" rel="noopener"><div class="top"><em>03</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><span class="who">BOSS.ARCH · TikTok</span><h3>Funny Hook and Key Cuts</h3><p class="vd">I was responsible for the funny hook and the important cuts.</p><div class="bot">Watch on TikTok<b class="arr" aria-hidden="true">&rarr;</b></div></a>
+      <a class="vc rv" href="https://www.tiktok.com/@bossarchzeroone/video/7615883796742720786" target="_blank" rel="noopener"><div class="top"><em>04</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><span class="who">BOSS.ARCH · TikTok</span><h3>Sound Effects and Key Cuts</h3><p class="vd">I added the meaningful sound effects and made the important cuts.</p><div class="bot">Watch on TikTok<b class="arr" aria-hidden="true">&rarr;</b></div></a>
+      <a class="vc rv" style="--dl:0.1s" href="https://www.tiktok.com/@bossarchzeroone/video/7616916456927710472" target="_blank" rel="noopener"><div class="top"><em>05</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><span class="who">BOSS.ARCH · TikTok</span><h3>Edited From Scratch</h3><p class="vd">I edited this from scratch, adding video and sound effects, music and memes. Other editors later re-cut most of it, so the published pacing differs from my edit.</p><div class="bot">Watch on TikTok<b class="arr" aria-hidden="true">&rarr;</b></div></a>
+      <a class="vc rv" style="--dl:0.2s" href="https://www.tiktok.com/@lnsanity21/video/7323992667203849479" target="_blank" rel="noopener"><div class="top"><em>06</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><span class="who">Insanity21 · TikTok</span><h3>My First Viral Short</h3><p class="vd">My first viral short on my Insanity21 TikTok account.</p><div class="bot">Watch on TikTok<b class="arr" aria-hidden="true">&rarr;</b></div></a>
+      <a class="vc rv" href="https://www.tiktok.com/@lnsanity21/video/7674127696925838593" target="_blank" rel="noopener"><div class="top"><em>07</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><span class="who">Insanity21 · TikTok</span><h3>Ad-libs and Funny Moments</h3><p class="vd">Shows my ad-lib skills and my eye for funny moments.</p><div class="bot">Watch on TikTok<b class="arr" aria-hidden="true">&rarr;</b></div></a>
+      <a class="vc rv" style="--dl:0.1s" href="https://www.tiktok.com/@lnsanity21/video/7674127835639926032" target="_blank" rel="noopener"><div class="top"><em>08</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><span class="who">Insanity21 · TikTok</span><h3>My Second Viral Short</h3><p class="vd">My second viral short. It's very useful, and a lot of people saved it.</p><div class="bot">Watch on TikTok<b class="arr" aria-hidden="true">&rarr;</b></div></a>
+      <a class="vc rv" style="--dl:0.2s" href="https://youtu.be/qG-uDk53OsQ" target="_blank" rel="noopener"><div class="top"><em>09</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><span class="who">YouTube · Blender</span><h3>3D Intro Made in Blender</h3><p class="vd">A client asked for a 3D intro, so I made one in Blender.</p><div class="bot">Watch on YouTube<b class="arr" aria-hidden="true">&rarr;</b></div></a>
+      <a class="vc rv" href="https://www.facebook.com/share/v/1DuJGwAMJS/" target="_blank" rel="noopener"><div class="top"><em>10</em><i><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#1f2422"/></svg></i></div><span class="who">Facebook</span><h3>Where It All Sparked</h3><div class="bot">Watch on Facebook<b class="arr" aria-hidden="true">&rarr;</b></div></a>
     </div>
-    <a class="btn rv" style="margin-top:26px" href="https://drive.google.com/drive/folders/1Juj_I8SDnfQTE2p0vf05QQWbVkgBHvHb?usp=drive_link" target="_blank" rel="noopener">Open the full Drive folder</a>
 
     <div style="margin-top:80px">
       <p class="lab rv" data-type>What I bring</p>
       <div class="bring">
         <div class="rv">Video editing</div><div class="rv" style="--dl:.08s">Thumbnail generation</div><div class="rv" style="--dl:.16s">Graphic design</div><div class="rv" style="--dl:.24s">Multimedia and content production</div>
       </div>
-      <ul class="chips"><li>CapCut Pro</li><li>Vegas Pro</li><li>Adobe Premiere Pro</li><li>Adobe After Effects</li><li>DaVinci Resolve</li><li>Adobe Photoshop</li><li>Adobe Illustrator</li><li>Canva</li><li>Figma</li><li>AI prompt engineering</li></ul>
+      <ul class="chips"><li>CapCut Pro</li><li>Vegas Pro</li><li>Adobe Premiere Pro</li><li>Adobe After Effects</li><li>DaVinci Resolve</li><li>Adobe Photoshop</li><li>Adobe Illustrator</li><li>Blender (3D)</li><li>Canva</li><li>Figma</li><li>AI prompt engineering</li></ul>
     </div>
   </div>
 </section>
@@ -591,7 +595,7 @@ footer{background:var(--ink);color:var(--mute);text-align:center;padding:22px;fo
     <div>
       <p class="lab rv" data-type>About</p>
       <h2 class="rv" style="font-size:clamp(2.2rem,4.6vw,3.6rem)">Engineering background, designer's eye.</h2>
-      <p class="rv">I'm a Computer Engineering student who combines technical skills with a user-focused mindset. I apply analytical thinking and creative problem-solving to every project, from debugging code to prototyping screens in Figma.</p>
+      <p class="rv">I'm a Computer Engineering graduate who combines technical skills with a user-focused mindset. I apply analytical thinking and creative problem-solving to every project, from debugging code to prototyping screens in Figma.</p>
       <p class="rv">I lead teams, write the code, and design the interface, so a project can go from requirements to a working prototype with one person who understands every layer.</p>
     </div>
     <div style="padding-top:40px">
@@ -635,7 +639,7 @@ footer{background:var(--ink);color:var(--mute);text-align:center;padding:22px;fo
   <div class="wrap">
     <p class="lab rv" data-type>Education</p>
     <h2 class="rv">Where I studied.</h2>
-    <div class="edu rv"><img src="assets/sti.webp" alt="STI logo"><div><h3>BS in Computer Engineering</h3><p>STI Global City, Taguig · 2023 to present</p></div></div>
+    <div class="edu rv"><img src="assets/sti.webp" alt="STI logo"><div><h3>BS in Computer Engineering</h3><p>STI Global City, Taguig · 2023 to 2026</p></div></div>
     <div class="edu rv"><img src="assets/rtu.webp" alt="Rizal Technological University logo"><div><h3>BS in Civil Engineering</h3><p>Rizal Technological University, Pasig · 2018 to 2022</p></div></div>
   </div>
 </section>
