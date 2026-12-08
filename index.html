@@ -215,6 +215,11 @@ body[data-side=creative] .menu .r-ve,body[data-side=tech] .menu .r-ui{order:-1}
 .vc .bot{display:flex;align-items:center;gap:10px;color:var(--lime);font-weight:700;font-size:.95rem;margin-top:auto}
 .vc{gap:12px;min-height:300px}.vc h3{margin-top:0;font-size:1.45rem}
 .vc .who{font-weight:700;font-size:.85rem;color:var(--mute)}.vc .vd{color:var(--mute);font-size:.95rem;line-height:1.55}
+.vids .vc:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"who top" "h3 top" "vd top" "bot top";column-gap:40px;row-gap:12px;align-content:start;min-height:0;padding:36px 40px}
+.vids .vc:first-child .top{grid-area:top;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:22px}
+.vids .vc:first-child em{font-size:5.4rem}
+.vids .vc:first-child .who{grid-area:who}.vids .vc:first-child h3{grid-area:h3;font-size:clamp(2.1rem,4.4vw,3.4rem)}
+.vids .vc:first-child .vd{grid-area:vd;max-width:52ch;font-size:1.1rem}.vids .vc:first-child .bot{grid-area:bot;margin-top:14px;font-size:1.05rem}
 .bring{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:14px 0 30px}
 .bring div{background:var(--panel);color:#fff;border-top:4px solid var(--lime);border-radius:20px;padding:24px;font:800 1.45rem var(--d);line-height:1.1;transition:transform .4s var(--ease)}
 .bring div:hover{transform:translateY(-6px)}
